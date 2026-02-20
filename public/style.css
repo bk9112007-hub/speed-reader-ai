@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+textarea {
+  width: 90%;
+  height: 150px;
+  background: #161b22;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+}
+
+#reader {
+  margin-top: 40px;
+  font-size: 48px;
+  min-height: 80px;
+}
+
+button, input {
+  margin: 8px;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+#reader {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  word-wrap: break-word;
+}
