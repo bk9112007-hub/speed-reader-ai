@@ -43,3 +43,17 @@ function pause() {
 function rewind() {
   index = Math.max(0, index - 20);
 }
+async function summarizeText() {
+  const text = document.getElementById("textInput").value;
+
+  const response = await fetch("/summarize", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ text })
+  });
+
+  const data = await response.json();
+  document.getElementById("summary").innerText = data.summary;
+}
